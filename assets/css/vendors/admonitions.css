@@ -114,7 +114,7 @@ html[data-theme=dark], body[data-theme=dark], html[data-bs-theme=dark], html[dat
   display: flex;
   align-items: center;
   font-weight: 600;
-  font-size: 1.1rem;
+  font-size: inherit;
   border-radius: 4px 4px 0 0;
   transition: color 0.3s ease;
   position: relative;
